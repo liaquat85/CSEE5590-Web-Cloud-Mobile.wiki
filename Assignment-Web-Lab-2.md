@@ -37,12 +37,17 @@ function noSuchNews(news) {
 
 2. The app should have the following
 a.	A registration page
+
 ![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/3.JPG)
+
 ![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/31.JPG)
+
 b.	A login page
+
 ![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/4.JPG)
-c.	A home page (News page)
-image5
+
+
+
 
 
 # Part 2 Develop a Tic-Tac-Toe game with Angular JS

@@ -7,7 +7,7 @@
 
 I have made the app using the same webpage that we used in the ICE in-class exercise for GitHub user finder. I have implemented the javascript file and use the classes concept to show the results. I have also used bootstrap so that I can show two columns side by side by showing the news by topic and by source. 
 
-image1  
+![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/1.JPG)  
   
 
 ### * Each result should at least contain headlines and image of their corresponding articles along with a timestamp of the published article. On clicking the image, the related article must be displayed in a new tab
@@ -20,9 +20,11 @@ I have put all the details about the news in the different classes so that user 
     <div class="url1"></div><br>
 ```
 
-image2
+![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/2.JPG)
 ### * Handle any unexpected values by displaying appropriate message
 
+
+For that purpose, I have used the simple text that no such news is there. 
 ```
 function noSuchNews(news) {
     //3. set the elements such that a suitable message is displayed
@@ -31,14 +33,16 @@ function noSuchNews(news) {
 }
 ```
 
-for that purpose, I have used the simple text that no such news is there. 
 
-For that purpose I have 
 
 2. The app should have the following
 a.	A registration page
+![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/3.JPG)
+![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/31.JPG)
 b.	A login page
+![](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/Part%201/4.JPG)
 c.	A home page (News page)
+image5
 
 
 # Part 2 Develop a Tic-Tac-Toe game with Angular JS

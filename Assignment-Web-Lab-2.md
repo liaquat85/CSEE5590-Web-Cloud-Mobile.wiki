@@ -1,3 +1,46 @@
+# Part1: News App (using API)
+
+ ## 1.  Create an app which makes asynchronous calls to the BBC News API and displays the required content. The page should have provision to display news by
+### a. Topic (e.g.: BitCoin)
+### b. Source of news (e.g.: TechCrunch, acm.org, BBC News)
+### * When the user searches by topic or source or both, the relevant results should be displayed accordingly. 
+
+I have made the app using the same webpage that we used in the ICE in-class exercise for GitHub user finder. I have implemented the javascript file and use the classes concept to show the results. I have also used bootstrap so that I can show two columns side by side by showing the news by topic and by source. 
+
+image1  
+  
+
+### * Each result should at least contain headlines and image of their corresponding articles along with a timestamp of the published article. On clicking the image, the related article must be displayed in a new tab
+I have put all the details about the news in the different classes so that user can see the news, author name, description and also link to that news.
+
+```     <h2 class="title1"></h2><br>
+    <div class="author1"></div><br>
+    <div class="publishedAt1"></div><br>
+    <p class="description1"></p><br>
+    <div class="url1"></div><br>
+```
+
+image2
+### * Handle any unexpected values by displaying appropriate message
+
+```
+function noSuchNews(news) {
+    //3. set the elements such that a suitable message is displayed
+    $('h3').text("No such news with this topic")
+
+}
+```
+
+for that purpose, I have used the simple text that no such news is there. 
+
+For that purpose I have 
+
+2. The app should have the following
+a.	A registration page
+b.	A login page
+c.	A home page (News page)
+
+
 # Part 2 Develop a Tic-Tac-Toe game with Angular JS
 
 ## 1. Define an empty board (3*3) [It can be any m*m, but minimum 3*3]

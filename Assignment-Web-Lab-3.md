@@ -38,5 +38,43 @@ function initialize() {
 }
 ```
 
+I created another function for the form when the form is submitted means when the search button is clicked then this function will run 
+
+```
+var req = gapi.client.youtube.search.list({
+            part: "snippet",
+            type: "video",
+
+            q: $("#search").val(),
+            maxResults: 5,
+            order: "relevance",
+            publishedAfter: "2010-01-01T00:00:00Z"
+        });
+```
+
+and the result is displayed 
+```
+  req.execute(function (response) {
+            var results = response.result;
+            $("#results").html("");
+            $.each(results.items, function (index, item) {
+                $.get("tpl/item.html", function (data) {
+                    $("#results").append(tplawesome(data, [{"title": item.snippet.title, "videoid": item.id.videoId}]));
+                });
+            });
+            resetVideoHeight();
+        });
+```
+I have made another html document which for layout for videos that comes through the JSON of the YouTubeAPI. 
+
+```
+<div class="item">
+    <h2>{{title}}</h2>
+    <iframe class="video w100" width="640" height="360" src="//www.youtube.com/embed/{{videoid}}" frameborder="0" allowfullscreen></iframe>
+</div>
+```
+The end result is as follows
+image2
+
 
 

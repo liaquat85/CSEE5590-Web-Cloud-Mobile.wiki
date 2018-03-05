@@ -12,7 +12,7 @@ I have made a simple UI page in and used Bootstrap for managing the layout of th
                 <div id="results"></div>
             </div>
 ```
-Image 1
+![simpleUI](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%201/1.JPG)
 
 I have changed the colors in the Style.css file
 ```
@@ -74,7 +74,7 @@ I have made another html document which for layout for videos that comes through
 </div>
 ```
 The end result is as follows
-image2
+![output result](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%201/2.JPG)
 
 
 

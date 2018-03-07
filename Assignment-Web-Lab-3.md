@@ -74,11 +74,11 @@ In the [index.html](https://github.com/liaquat85/CSEE5590-Web-Cloud-mobile/blob/
 ```
 
 the way the app works is first you have to run the server that is an index.js file. then you connect to localhost:3000 to listen to an index.html file which is as follows
-image1
+![1](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%202/1.JPG)
 you will enter the username then it will display the user profile pic along with the number of friends it has.
-image2
+![2](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%202/2.JPG)
 After that, you have to click on the link to get the D3 Visualization for username friendslist.
-image3
+![3](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%202/3.JPG)
 I have used the same D3 visualization files as I have used in the ICE6. The files are [dndtree.js](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%202/public/dndTree.js) and [index1.html](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%202/public/index1.html)
 
 

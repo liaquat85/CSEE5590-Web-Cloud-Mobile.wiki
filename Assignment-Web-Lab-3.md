@@ -31,9 +31,9 @@ form, #results { padding: 0 20px; }
 First I created a project in Google Console and then add YouTube API and get the key from that. A function I made initialize() which is used to connect to the YouTubeAPI. 
 ```
 function initialize() {
-    gapi.client.setApiKey("#API KEY FROM GOOGLE");
+    gapi.client.setApiKey("#GOOGLEYOUTUBEAPIKEY"); // I have entered my Google API key here
     gapi.client.load("youtube", "v3", function () {
-        // yt api is ready
+        // youtube API is ready now
     });
 }
 ```
@@ -41,6 +41,7 @@ function initialize() {
 I created another function for the form when the form is submitted means when the search button is clicked then this function will run 
 
 ```
+//used this function from documentation of youtube API
 var req = gapi.client.youtube.search.list({
             part: "snippet",
             type: "video",
@@ -54,7 +55,8 @@ var req = gapi.client.youtube.search.list({
 
 and the result is displayed 
 ```
-  req.execute(function (response) {
+// to display the results in index.html  
+req.execute(function (response) {
             var results = response.result;
             $("#results").html("");
             $.each(results.items, function (index, item) {
@@ -77,4 +79,7 @@ The end result is as follows
 ![output result](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%201/2.JPG)
 
 
+# 2. Get the twitter friends list using twitter API (https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/overview) and visualize them through D3.JS1.
+
+First I made an app in developers side of twitter.com. I get my API secret keys from there. First I install the npm library of twit for which the command is "npm install twitt". After that, I made an [Index.js](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/Task%202/index.js) file 
 

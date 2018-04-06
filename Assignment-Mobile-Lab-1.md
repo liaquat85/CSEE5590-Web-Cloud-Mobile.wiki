@@ -336,12 +336,14 @@ I have used Relative Layout and constraint layout and also linear layout so that
 # 3. On clicking Sign Up button user
 ### * Should have a form to take basic information from the user.
 my signup page is simple it just asking for email address and password.
-
-
-### * Takes the user to IndexPage
-on signup the user will be directed to Index page.
 image5
 
+### * Takes the user to IndexPage
+on signup the user will be directed to the Index page. which is just the portfolio page of my website which is https://liaquat85.github.io/
 
 # 4. IndexPage
 ### * Should have buttons like Go to Home Page, help, settings etc. (You can have more as  per  your  imagination  to  make  the  application  look  more  interactive  and  better) and should navigate to different pages when user click on these respective buttons
+In the index page I have just uploaded my github profile protfolio page https://liaquat85.github.io/
+image6
+
+image6

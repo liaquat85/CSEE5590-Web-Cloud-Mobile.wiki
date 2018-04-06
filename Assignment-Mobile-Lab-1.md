@@ -4,7 +4,7 @@
 ### * SignUp
 I have made separate activities for each option. So the main page is as follows
 
-image1
+![Image1](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%201/1.JPG)
 
 as shown above, it has two option SignIn and SignUp. I have used a background image to give the application a new look. 
 The java code for the main application is
@@ -88,7 +88,7 @@ as you can see I have created two new activities with xml file for each signin a
 
 for that part, I have implemented another activity which is like this
 
-image2
+![image2](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%201/2.JPG)
 
 All three option has their own activities files.
 ### manual login code
@@ -219,8 +219,7 @@ public class SignInManual extends AppCompatActivity {
 
 
 ### Facebook Signin
-image3
-```
+![image3](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%201/3.JPG)```
 
 public class FacebookSignIn extends AppCompatActivity {
 
@@ -278,7 +277,7 @@ public void redirectToSearchPage(){
 ###  Implement Forgot password feature
 
 the screen for forget password feature is 
-image4
+![image4](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%201/4.JPG)
 ```
 public class ForgetPassword extends AppCompatActivity {
 
@@ -336,7 +335,7 @@ I have used Relative Layout and constraint layout and also linear layout so that
 # 3. On clicking Sign Up button user
 ### * Should have a form to take basic information from the user.
 my signup page is simple it just asking for email address and password.
-image5
+![image5](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%201/5.JPG)
 
 ### * Takes the user to IndexPage
 on signup the user will be directed to the Index page. which is just the portfolio page of my website which is https://liaquat85.github.io/
@@ -344,6 +343,9 @@ on signup the user will be directed to the Index page. which is just the portfol
 # 4. IndexPage
 ### * Should have buttons like Go to Home Page, help, settings etc. (You can have more as  per  your  imagination  to  make  the  application  look  more  interactive  and  better) and should navigate to different pages when user click on these respective buttons
 In the index page I have just uploaded my github profile protfolio page https://liaquat85.github.io/
-image6
 
-image6
+![image6](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%201/6.JPG)
+
+
+The project is uploaded to git on this folder
+https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/tree/master/Lab%201/Login

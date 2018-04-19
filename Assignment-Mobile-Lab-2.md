@@ -34,5 +34,24 @@ It's just a simple linear layout with one text view for printing the number of s
 
 Image1
  
-### When a user clicks on start pedometer, moves around the app should count the steps. When the stop pedometer button is clicked the count should stop irrespective of motion. 
+### 3. When a user clicks on start pedometer, moves around the app should count the steps. When the stop pedometer button is clicked the count should stop irrespective of motion. 
+Since this needs an android phone which I do not have I am using the picture given in the instructions of the assignment.
 
+Image2
+
+### 4.	Follow the TODO instructions given in the MainActivity.java file 
+the code snippets for TODO are as follows
+```
+        // TODO: 1. Get an instance of the SensorManager and assign it to the variable 'sensorManager'
+        sensorManager = (SensorManager) getSystemService(SENSOR_SERVICE);
+        sensor = sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER);
+                    //Also get an instance of approriate sensor and assign it the variable 'sensor'
+        //TODO: 2. Create an instance of StepDetector &assign it to variable 'simpleStepDetector' and register a listener on it
+        simpleStepDetector = new StepDetector();
+        simpleStepDetector.registerListener(this);
+        //TODO: 3. Get the views from the activity_main.xml and assign to variables 'TvSteps','BtnStart','BtnStop' variables suitably
+        TvSteps = (TextView) findViewById(R.id.tv_steps);
+        BtnStart = (Button) findViewById(R.id.btn_start);
+        BtnStop = (Button) findViewById(R.id.btn_stop);
+```
+the code is just making manager to manage the sensor and then selecting the accelerometer and then make a new function on for stepdetector from the class and in the end just showing the number of steps it counted on the UI.

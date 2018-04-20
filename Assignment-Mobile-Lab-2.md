@@ -206,7 +206,7 @@ Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
 ## 2.	Represent the results obtained in interesting views and layouts
 the UI for the hardcoded image. 
 
-Image 3 nand image 4 
 
-
+![image before detection](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/3.PNG)
+![Image after detection](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/4.PNG)
 

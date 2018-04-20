@@ -57,6 +57,5 @@ the code snippets for TODO are as follows
 the code is just making manager to manage the sensor and then selecting the accelerometer and then make a new function on for stepdetector from the class and in the end just showing the number of steps it counted on the UI.
 
 # PART II
-## Create a mobile application with the following requirements. The application should have good UI/UX.
-##1.	Create an app that recognizes the facial features in a given picture and gives details about the status of their eyes and smile etc.This will be a good place to start. Use your own image input. Optional: Add face tracking feature that detects faces in a given video in your app. 
-##2.	Represent the results obtained in interesting views and layouts
+## Create a mobile application with the following requirements. The application should have good UI/UX. 1. Create an app that recognizes the facial features in a given picture and gives details about the status of their eyes and smile etc.This will be a good place to start. Use your own image input. Optional: Add face tracking feature that detects faces in a given video in your app. 
+## 2.	Represent the results obtained in interesting views and layouts

@@ -32,12 +32,12 @@ I have created a new layout file for this purpose and the code for that file is
 ```
 It's just a simple linear layout with one text view for printing the number of steps and two buttons one for starting the counter for step and one for stopping the counting of steps.
 
-Image1
+![UI ](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/1.png)
  
 ### 3. When a user clicks on start pedometer, moves around the app should count the steps. When the stop pedometer button is clicked the count should stop irrespective of motion. 
 Since this needs an android phone which I do not have I am using the picture given in the instructions of the assignment.
 
-Image2
+![Counted Step](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%202/2.png)
 
 ### 4.	Follow the TODO instructions given in the MainActivity.java file 
 the code snippets for TODO are as follows

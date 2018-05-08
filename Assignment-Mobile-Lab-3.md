@@ -311,5 +311,5 @@ public class TaskItemAdapter extends ArrayAdapter<TaskItem>  {
 ```
  
 
-
+I have added the functionality of rating in the new activity when user enter the value and click the submit button then that value is passed to firebasedatabase. 
 ![4](https://github.com/liaquat85/CSEE5590-Web-Cloud-Mobile/blob/master/Lab%203/4.JPG)
